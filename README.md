@@ -1,4 +1,4 @@
-# LostGiga
+# NejcZagorsek
 
 👋 Živjo, dobrodošel na mojem GitHub profilu!
 💻 O meni
